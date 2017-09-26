@@ -1,2 +1,2 @@
 Welcome to the Biodemography wiki!
-![](Biodemography/img/biodemographyIntroSlide.jpg)
+![](https://github.com/skchronicles/Biodemography/img/biodemographyIntroSlide.jpg)
